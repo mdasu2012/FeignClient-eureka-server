@@ -13,5 +13,7 @@ then run FeignClient-OrderService and FeignClient-InventoryService applications
 
 then both servcies are registered in eureka server
 
-![Uploading image.png…]()
+
+<img width="1920" height="1020" alt="image" src="https://github.com/user-attachments/assets/b34a5f33-7d41-45f4-b743-a0c7c2759017" />
+
 
